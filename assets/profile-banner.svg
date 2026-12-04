@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Dipayan Paul | Software Engineer and Data Analyst</title>
+  <desc id="desc">An animated navy and teal banner connecting software, data and practical business solutions.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#102b39"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1100" cy="30" r="210" fill="#2dd4bf" opacity=".035"/>
+  <path d="M0 310 Q300 270 600 314 T1200 300 V360 H0Z" fill="#2dd4bf" opacity=".055">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 310 Q300 270 600 314 T1200 300 V360 H0Z;M0 300 Q300 330 600 290 T1200 310 V360 H0Z;M0 310 Q300 270 600 314 T1200 300 V360 H0Z"/>
+  </path>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="69" fill="#5eead4" font-size="14" letter-spacing="4">CODE / DATA / IMPACT</text>
+    <text x="60" y="149" fill="#f0f6fc" font-size="64" font-weight="700">Dipayan Paul</text>
+    <text x="64" y="195" fill="#b8c9db" font-size="25">Software Engineer &amp; Data Analyst</text>
+    <path d="M64 225 H585" stroke="url(#line)" stroke-width="2"/>
+    <text x="64" y="263" fill="#8fa8bb" font-size="18">Turning business problems into useful software.</text>
+    <g font-size="14" fill="#d4e8f4">
+      <rect x="64" y="292" width="100" height="31" rx="15" fill="#173746" stroke="#285367"/><text x="89" y="313">PYTHON</text>
+      <rect x="177" y="292" width="73" height="31" rx="15" fill="#173746" stroke="#285367"/><text x="199" y="313">SQL</text>
+      <rect x="263" y="292" width="128" height="31" rx="15" fill="#173746" stroke="#285367"/><text x="280" y="313">JAVASCRIPT</text>
+      <text x="423" y="313" fill="#8fa8bb">KOLKATA, INDIA</text>
+    </g>
+    <g transform="translate(805 66)">
+      <rect width="315" height="225" rx="16" fill="#0b1625" stroke="#234353"/>
+      <circle cx="22" cy="22" r="4" fill="#2dd4bf"/>
+      <circle cx="38" cy="22" r="4" fill="#60a5fa"/>
+      <circle cx="54" cy="22" r="4" fill="#7c8ba4"/>
+      <text x="24" y="66" fill="#7895a9" font-size="12" letter-spacing="2">BUILD. ANALYZE. IMPROVE.</text>
+      <path d="M25 181H290M25 91V181" stroke="#233b4d" fill="none"/>
+      <path d="M29 164L75 150L118 158L162 122L205 130L250 98L287 108" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle r="5" fill="#5eead4">
+        <animateMotion dur="6s" repeatCount="indefinite" path="M29 164L75 150L118 158L162 122L205 130L250 98L287 108"/>
+        <animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="25" y="207" fill="#8fa8bb" font-size="12">From raw data to clear decisions</text>
+    </g>
+  </g>
+</svg>
