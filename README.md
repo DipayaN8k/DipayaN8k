@@ -17,6 +17,7 @@
 - ☕ Turn cafe sales data into **menu profit insights, stock priorities, prep forecasts and combo recommendations** with Cafe Insights.
 - 🌱 Project experience with **CNN-based crop disease detection and Gemini Vision**, including technical documentation, reporting and presentation.
 - 💼 **Co-founder of Sparrowgen** — client discovery, requirements gathering, project scoping and website delivery for small businesses.
+  - I have **write access as a collaborator** on the original SparrowGen repository. My work includes adding a client site to the portfolio and refining the service section’s visual styling. [Original repository](https://github.com/ano777/SparrowGen) · [My commits on `main`](https://github.com/ano777/SparrowGen/commits/main/?author=DipayaN8k) · [Portfolio update](https://github.com/ano777/SparrowGen/commit/7328e44f1edf778e1b8edcb0d1915bc180f92443) · [Styling update](https://github.com/ano777/SparrowGen/commit/8f21a9dbaffa9309ed6dfc8215f5359a3780a411)
 - 📚 Currently learning **LLM applications, RAG and AI automation workflows**.
 - 🎓 **B.Tech in Computer Science Engineering** — Future Institute of Engineering and Management, Kolkata (2026).
 - 📍 **Kolkata, India** · Open to entry-level **software engineering and data analyst** opportunities.
