@@ -116,6 +116,14 @@ The business side of building software: understanding a client's customers, agre
 
 ## 📌 Featured Projects
 
+### 🌐 [SparrowGen — Web Development Studio](https://github.com/ano777/SparrowGen)
+
+`Next.js` `TypeScript`
+
+- Builds hand-coded websites for small businesses. I contributed to the studio’s portfolio and public website as a collaborator on the original repository.
+
+**[Original repository](https://github.com/ano777/SparrowGen) · [My commits on `main`](https://github.com/ano777/SparrowGen/commits/main/?author=DipayaN8k)**
+
 ### 📊 [WorkForce AI — Data Analyst Job Market Intelligence](https://github.com/DipayaN8k/workforce-ai-dashboard)
 
 `Python` `SQL` `Pandas` `Scikit-learn` `Streamlit`
